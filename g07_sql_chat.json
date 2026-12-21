@@ -1,0 +1,39 @@
+{
+  "turns": [
+    {
+      "id": "t1",
+      "question": "What was the total revenue from customers in Germany in 2024?",
+      "sql": "SELECT SUM(o.total_amount) FROM orders o JOIN customers c ON o.customer_id = c.customer_id WHERE c.country = 'Germany' AND o.order_date >= '2024-01-01' AND o.order_date < '2025-01-01'",
+      "tables": [
+        "customers",
+        "orders"
+      ],
+      "answer_value": 98028.42,
+      "answer": "The result is 98028.42."
+    },
+    {
+      "id": "t2",
+      "question": "And in 2023?",
+      "sql": "SELECT SUM(o.total_amount) FROM orders o JOIN customers c ON o.customer_id = c.customer_id WHERE c.country = 'Germany' AND o.order_date >= '2023-01-01' AND o.order_date < '2024-01-01'",
+      "tables": [
+        "customers",
+        "orders"
+      ],
+      "answer_value": 60954.82,
+      "answer": "The result is 60954.82."
+    },
+    {
+      "id": "t3",
+      "question": "Which product earned the most from them that year?",
+      "sql": "SELECT p.product_name, SUM(oi.line_total) FROM order_items oi JOIN products p ON oi.product_id = p.product_id JOIN orders o ON oi.order_id = o.order_id JOIN customers c ON o.customer_id = c.customer_id WHERE c.country = 'Germany' AND o.order_date >= '2023-01-01' AND o.order_date < '2024-01-01' AND o.status != 'cancelled' GROUP BY p.product_name ORDER BY SUM(oi.line_total) DESC LIMIT 1",
+      "tables": [
+        "customers",
+        "order_items",
+        "orders",
+        "products"
+      ],
+      "answer_value": "Leather Handbag",
+      "answer": "Leather Handbag was the highest-revenue product, with revenue 5786.80."
+    }
+  ]
+}
