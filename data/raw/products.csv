@@ -1,0 +1,37 @@
+product_id,product_name,category,list_price
+P01,Banana Fibre Basket,Coir & Natural,6.07
+P02,Coir Pith Block,Coir & Natural,2.27
+P03,Jute Shopping Bag,Coir & Natural,2.73
+P04,Alphonso Mango Pulp,Food,2.83
+P05,Moringa Powder,Food,7.70
+P06,Virgin Coconut Oil,Food,6.08
+P07,Bell Metal Lamp,Handicrafts,41.69
+P08,Brass Diya,Handicrafts,9.41
+P09,Terracotta Vase,Handicrafts,10.46
+P10,Wooden Elephant,Handicrafts,15.84
+P11,Leather Handbag,Leather,52.25
+P12,Leather Sandals,Leather,17.52
+P13,Leather Wallet,Leather,13.13
+P14,Cinnamon Sticks,Spices,11.42
+P15,Cloves,Spices,14.98
+P16,Coriander Seeds,Spices,3.43
+P17,Cumin Seeds,Spices,7.30
+P18,Fenugreek Seeds,Spices,3.49
+P19,Green Cardamom,Spices,30.56
+P20,Guntur Red Chilli,Spices,4.62
+P21,Malabar Black Pepper,Spices,8.66
+P22,Mustard Seeds,Spices,3.19
+P23,Nutmeg,Spices,14.02
+P24,Star Anise,Spices,10.26
+P25,Turmeric Fingers,Spices,4.23
+P26,Arabica Coffee Beans,Tea & Coffee,15.43
+P27,Assam CTC Tea,Tea & Coffee,7.19
+P28,Filter Coffee Powder,Tea & Coffee,15.34
+P29,Green Tea,Tea & Coffee,16.47
+P30,Masala Chai Blend,Tea & Coffee,12.97
+P31,Robusta Coffee Beans,Tea & Coffee,8.93
+P32,Cotton Bedsheet,Textiles,12.26
+P33,Handloom Saree,Textiles,48.57
+P34,Linen Table Runner,Textiles,10.21
+P35,Organic Cotton T-Shirt,Textiles,7.20
+P36,Silk Scarf,Textiles,24.50

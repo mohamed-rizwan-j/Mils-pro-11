@@ -1,0 +1,27 @@
+# FastAPI 0.115 requires Starlette >=0.40,<0.42. Pin the pair to prevent the
+# previously observed FastAPI 0.115.6 / Starlette 1.7 router API mismatch.
+fastapi==0.115.6
+starlette==0.41.3
+pydantic>=2.11,<3
+uvicorn==0.34.0
+httpx==0.28.1
+mcp==1.28.1
+# MCP's SSE dependency must support the project's pinned Starlette 0.41.3.
+sse-starlette==2.2.1
+
+python-dotenv>=1.0,<2
+openai>=1.59,<2
+SQLAlchemy>=2.0,<3
+numpy>=1.26,<3
+langchain-core>=0.3.28,<2
+langchain>=1,<2
+langchain-openai>=0.3,<2
+langchain-community>=0.3,<1
+faiss-cpu>=1.9,<2
+sentence-transformers>=3.3,<6
+chromadb>=0.5,<2
+pypdf>=5,<7
+google-search-results>=2.4,<3
+wikipedia>=1.4,<2
+langfuse>=3,<5
+pytest>=8,<9
